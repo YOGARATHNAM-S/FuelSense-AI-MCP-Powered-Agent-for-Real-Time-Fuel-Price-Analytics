@@ -337,7 +337,7 @@ This project is licensed under the MIT License - see the LICENSE file in the all
 ![My Project Screenshot](output/o3.png)
 ---
 ---
-## Live link:[FuelSenseAI]()
+## Live link:[FuelSenseAI](https://bakery-274952478977.europe-west1.run.app)
 ---
 ---
 
